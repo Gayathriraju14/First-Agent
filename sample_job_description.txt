@@ -1,0 +1,2 @@
+Junior Data Scientist - Example Role
+We are looking for an entry-level Data Scientist to support data cleaning, exploratory analysis, dashboarding, and machine learning experiments. You will work with Python, SQL, pandas, scikit-learn, statistics, model evaluation, data visualisation, stakeholder communication, and cloud-based data workflows. Experience with Git, APIs, notebooks, documentation, and business problem solving is valued. Internship, university project, or graduate experience is acceptable.

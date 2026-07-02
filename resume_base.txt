@@ -1,0 +1,37 @@
+Gayathri Raju
+Sydney, Australia | Master of Computer Science, University of Sydney | AI and Data Science
+Target roles: Junior Data Analyst, Graduate Data Analyst, Junior Data Engineer, AI/ML Intern, Data Science Intern
+
+SUMMARY
+Master of Computer Science student specialising in AI and Data Science with experience across QA engineering, ERP product testing, data analysis, Python, SQL, machine learning coursework, and customer-facing operations. Interested in entry-level roles involving data pipelines, analytics dashboards, ML experimentation, QA automation, and business problem solving.
+
+TECHNICAL SKILLS
+Python, SQL, Pandas, NumPy, Matplotlib, scikit-learn, machine learning, data cleaning, exploratory data analysis, classification models, logistic regression, Naive Bayes, decision trees, bagging, boosting, XGBoost, KNN, SVM, PCA, SHAP, ROC AUC, F1 score, cross-validation, Selenium Java, ReadyAPI, Postman, Jenkins, AWS EC2, Git, Excel, Power BI basics.
+
+EXPERIENCE
+Softlabs, Intern | Jul 2025 - Present
+- Researched product features, tested system changes, and documented ERP workflows for business users and technical teams.
+- Created GRAPE ERP documentation across HR, organisation, leave, shift, attendance, and role-based access flows.
+- Collaborated with business analysts and testers to validate system behaviour and improve user-facing documentation.
+
+Associate Engineer - Quality Assurance | 1 year
+- Performed manual and automation testing using Selenium Java, ReadyAPI, Postman, and Jenkins.
+- Owned regression testing activities across software releases and reported defects across SDLC stages.
+- Supported API testing, security testing, performance testing, accessibility testing, and AWS EC2-based test environments.
+
+Customer Service Associate, Chennai Feast Catering | May 2024 - Jun 2025
+- Supported front-facing service, order processing, payment handling, service area organisation, and high-volume event operations.
+
+Holiday Sales Assistant, Strandbags Parramatta | Peak Trading
+- Handled POS/EFTPOS transactions, stock replenishment, product recommendations, visual presentation, and customer support.
+
+PROJECTS
+Heart Disease Classification Project, University of Sydney
+- Built and compared logistic regression, Naive Bayes, decision tree, bagging, AdaBoost, gradient boosting, KNN, and XGBoost models.
+- Used 10-fold stratified cross-validation, grid search, ROC AUC, F1 score, PR AUC, PCA, SHAP, and feature importance analysis.
+
+Auto Price Data Cleaning and EDA Project
+- Cleaned automotive pricing data, handled missing values, explored distributions, built visualisations, and identified key price drivers.
+
+FitAI Agent Concept
+- AI fitness and nutrition assistant concept involving user inputs, recommendations, and potential extension into LLM workflows and evaluation.
